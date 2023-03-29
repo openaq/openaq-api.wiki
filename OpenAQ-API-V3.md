@@ -77,7 +77,5 @@ The providers resource represents the entity from which OpenAQ has ingested the 
 
 Results can be filtered by the type of instrument based on two categories: reference grade and air sensor. Air sensor is the new language used for “low cost sensors”. By default both types are included in the results. Endpoints include a monitor query parameter which accepts a boolean (true/false), when true only includes reference grade monitor, when false only air sensors.
 
-
-
 ## Sensors
 V3 exposes an additional layer of the hierarchy of how data are stored within OpenAQ, sensors. Sensors are child objects of locations and are synonymous with the actual device collecting measurements. Accessing sensors in v3 provides additional information specifically in cases where a pollutant may be measured multiple times are a single location by different sensors. 
