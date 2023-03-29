@@ -18,7 +18,7 @@ Measurement data can now be “rolled up” to different time scales. By default
 ### Summary data
 With the added option of averaging measurement values, the API now provides a summary object to accompany the averaged value. This object provides additional context on the distribution of values within the given averaging period. The values included are:
 
-min: the minimum value in the period
+> min: the minimum value in the period
 q02: the 2nd percentile of the period
 q25 the 25th percentile of the period 
 median: median or 50th percentile of the period
@@ -28,7 +28,7 @@ Max: maximum value in the period
 Sd: the standard deviation of the the period
 
 ### Summary object
-
+```js
   "summary": {
         "min": 0,
         "q02": 0,
@@ -39,7 +39,7 @@ Sd: the standard deviation of the the period
         "max": 0,
         "sd": 0
       },
-
+```
 
 ### Data coverage
 When summarizing data the coverage of the period being averaged is essential to understand the validity of the averaged value. The coverage object provides information on data coverage for a given period of time. This object provides expected, observed and information on the time period covered.
@@ -47,7 +47,7 @@ When summarizing data the coverage of the period being averaged is essential to 
 E.g. a sensor that returns data every 2 minutes (Purple) will have an expected count of 30 for a given hour. If 3 measurements are missing from a given hour period the observedCount will be 27 and the percentComplete will 
 
 ### Coverage object
-
+```js
      "coverage": {
         "expectedCount": 0,
         "expectedInterval": "string",
@@ -64,7 +64,7 @@ E.g. a sensor that returns data every 2 minutes (Purple) will have an expected c
           "local": "string"
         }
       }
-
+```
 
 
 
