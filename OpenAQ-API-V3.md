@@ -1,4 +1,4 @@
-# OpenAQ API V3 Overview
+# Overview
 ## Measurements
 
 There is no longer a root /measurements endpoint. All measurements are a child resource of a location and so must be referenced from the parent location. In v2 location filtering is available as a query parameter, in v3 locations_id is now only a path parameter.
