@@ -18,14 +18,14 @@ Measurement data can now be “rolled up” to different time scales. By default
 ### Summary data
 With the added option of averaging measurement values, the API now provides a summary object to accompany the averaged value. This object provides additional context on the distribution of values within the given averaging period. The values included are:
 ```
-> min: the minimum value in the period
-> q02: the 2nd percentile of the period  
-> q25 the 25th percentile of the period  
-> median: median or 50th percentile of the period 
-> q75:  75th percentile of the period 
-> Q98: 98th percentile of the period 
-> Max: maximum value in the period 
-> Sd: the standard deviation of the the period
+min: the minimum value in the period
+q02: the 2nd percentile of the period  
+q25 the 25th percentile of the period  
+median: median or 50th percentile of the period 
+q75:  75th percentile of the period 
+Q98: 98th percentile of the period 
+Max: maximum value in the period 
+Sd: the standard deviation of the the period
 ```
 ### Summary object
 ```js
