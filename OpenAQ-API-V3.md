@@ -1,4 +1,10 @@
 # Overview
+
+The OpenAQ API version 3 is still under development and not intended for production use.
+
+The OpenAPI specification is available at staging.openaq.org/docs. The staging.openaq.org domain does not contain the full OpenAQ dataset and as such is not intended to provide full access.
+
+
 ## Measurements
 
 There is no longer a root /measurements endpoint. All measurements are a child resource of a location and so must be referenced from the parent location. In v2 location filtering is available as a query parameter, in v3 locations_id is now only a path parameter.
@@ -30,7 +36,7 @@ With the added option of averaging measurement values, the API now provides a su
 | Sd        | the standard deviation of the period   |
 
 ### Summary object
-```js
+```json
   "summary": {
         "min": 0,
         "q02": 0,
@@ -49,7 +55,7 @@ When summarizing data the coverage of the period being averaged is essential to 
 E.g. a sensor that returns data every 2 minutes (Purple) will have an expected count of 30 for a given hour. If 3 measurements are missing from a given hour period the observedCount will be 27 and the percentComplete will 
 
 ### Coverage object
-```js
+```json
      "coverage": {
         "expectedCount": 0,
         "expectedInterval": "string",
