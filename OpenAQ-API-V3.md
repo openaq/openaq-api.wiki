@@ -5,12 +5,12 @@ There is no longer a root /measurements endpoint. All measurements are a child r
 
 #### V2 
 
-/v2/measurements?location_id=2178
+`/v2/measurements?location_id=2178`
 
 
 #### V3 
 
-/v3/locations/2178/measurements
+`/v3/locations/2178/measurements`
 
 ### Periods
 Measurement data can now be “rolled up” to different time scales. By default the measurements endpoint provides all measurements at the hour interval, except in cases where the time interval is greater than 1 hour. In the case of locations that report at a sub-hour interval, hourly measurement values represent the average (mean) value of the preceding hour, i.e. 10:00 represents the mean of all measurements from 09:01 to 10:00. Other options include day, month, year. 
